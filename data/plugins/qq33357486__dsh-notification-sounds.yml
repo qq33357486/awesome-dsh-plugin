@@ -1,0 +1,6 @@
+url: https://github.com/qq33357486/dsh-notification-sounds
+name: qq33357486/dsh-notification-sounds
+category: notify
+description:
+  en: Plays bundled Chinese audio prompts when DSH needs user input or completes a task.
+  zh: DSH 需要用户操作时播放中文“任务等待”，任务完成时播放“任务完成”。
